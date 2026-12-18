@@ -1,12 +1,12 @@
 # Maintainer: Ari43 <arirera43 [at] gmail [dot] com>
-_pkgname=
-pkgname=
+_pkgname=_template
+pkgname=_template
 pkgver=0.1
 pkgrel=1
-pkgdesc=""
-arch=()
+pkgdesc="A template PKGBUILD"
+arch=('any')
 url=""
-license=('')
+license=('GPLv2')
 groups=()
 depends=()
 makedepends=('git')

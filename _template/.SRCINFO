@@ -1,0 +1,13 @@
+pkgbase = _template
+	pkgdesc = A template PKGBUILD
+	pkgver = 0.1
+	pkgrel = 1
+	arch = any
+	license = GPLv2
+	makedepends = git
+	provides = _template
+	conflicts = _template
+	source = _template::git+https://example.com/remote.git
+	sha256sums = SKIP
+
+pkgname = _template

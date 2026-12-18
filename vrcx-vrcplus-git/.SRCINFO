@@ -1,6 +1,6 @@
-pkgbase = vrcx-git
+pkgbase = vrcx-vrcplus-git
 	pkgdesc = Friendship management tool for VRChat (git version built with Electron)
-	pkgver = 2026.09.16.r175.g2929696
+	pkgver = 2026.11.14.r74.gd3a4de5
 	pkgrel = 1
 	url = https://github.com/vrcx-team/VRCX
 	arch = x86_64
@@ -24,7 +24,9 @@ pkgbase = vrcx-git
 	options = !lto
 	source = git+https://github.com/vrcx-team/VRCX.git
 	source = vrcx.desktop
+	source = vrcplus.patch
 	sha256sums = SKIP
 	sha256sums = 3e40d0056adfd86848cf0bc594bf399d9fff1f894d470bad90d2b232d17f95c5
+	sha256sums = e4e3d0465c46bbac793177a6f02fd86906aa1c72275ae36fd1e5b56cb2f03bdb
 
-pkgname = vrcx-git
+pkgname = vrcx-vrcplus-git

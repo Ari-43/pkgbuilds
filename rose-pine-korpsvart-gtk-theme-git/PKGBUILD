@@ -1,7 +1,7 @@
 # Maintainer: Ari43 <arirera43 [at] gmail [dot] com>
 _pkgname="rose-pine-korpsvart-gtk-theme"
 pkgname="$_pkgname-git"
-pkgver=r48.c4fdfa6
+pkgver=r45.c3b2f53
 pkgrel=1
 pkgdesc="@korpsvart's take on the Rose Pine GTK theme"
 arch=(any)
@@ -18,7 +18,8 @@ backup=()
 options=(!strip)
 install=
 source=(
-	"${_pkgname}::git+https://github.com/Fausto-Korpsvart/Rose-Pine-GTK-Theme"
+	# The current commit to this theme is broken and always uses Rose Pine Moon
+	"${_pkgname}::git+https://github.com/Fausto-Korpsvart/Rose-Pine-GTK-Theme#commit=c3b2f532e450b559189df755b337e406b5df47ab"
 	"parallel-fix.patch"
 )
 sha256sums=('SKIP'
@@ -41,25 +42,25 @@ package() {
 	cd "$srcdir/$_pkgname/themes/"
 	dest="${pkgdir}/usr/share/themes"
 	mkdir -p "${dest}"
-	faster_build=1
+	faster_build=0
 	# Using faster_build is about 5x faster on my 6c12t system. 
 	# This is stable from my testing, but the above variable can be changed to 0 to disable it if needed
 	if [[ $faster_build == 1 ]]; then
 		echo 'Using GNU parallel for drastically faster packaging.'
 		echo 'Please report any issues you encounter.'
 		parallel --halt now,fail=1 ::: \
-			"./install.sh --name ${_pkgname} 	 --theme all --dest ${dest}"\
-			"./install.sh --name ${_pkgname} 	 --theme all --dest ${dest} --size   compact"\
-			"./install.sh --name ${_pkgname} 	 --theme all --dest ${dest} --tweaks moon"\
-			"./install.sh --name ${_pkgname} 	 --theme all --dest ${dest} --tweaks moon    --size compact"\
-			"./install.sh --name ${_pkgname}-Black   --theme all --dest ${dest} --tweaks black"\
-			"./install.sh --name ${_pkgname}-Black   --theme all --dest ${dest} --tweaks black   --size compact"\
-			"./install.sh --name ${_pkgname}-Float   --theme all --dest ${dest} --tweaks float"\
-			"./install.sh --name ${_pkgname}-Float   --theme all --dest ${dest} --tweaks float   --size compact"\
-			"./install.sh --name ${_pkgname}-Outline --theme all --dest ${dest} --tweaks outline"\
-			"./install.sh --name ${_pkgname}-Outline --theme all --dest ${dest} --tweaks outline --size compact"\
-			"./install.sh --name ${_pkgname}-macOS   --theme all --dest ${dest} --tweaks macos"\
-			"./install.sh --name ${_pkgname}-macOS   --theme all --dest ${dest} --tweaks macos   --size compact"
+			"./install.sh --name rose-pine-korpsvart 	 --theme all --dest ${dest}"\
+			"./install.sh --name rose-pine-korpsvart 	 --theme all --dest ${dest} --size   compact"\
+			"./install.sh --name rose-pine-korpsvart-moon 	 --theme all --dest ${dest} --tweaks moon"\
+			"./install.sh --name rose-pine-korpsvart-moon 	 --theme all --dest ${dest} --tweaks moon    --size compact"\
+			"./install.sh --name rose-pine-korpsvart-black   --theme all --dest ${dest} --tweaks black"\
+			"./install.sh --name rose-pine-korpsvart-black   --theme all --dest ${dest} --tweaks black   --size compact"\
+			"./install.sh --name rose-pine-korpsvart-float   --theme all --dest ${dest} --tweaks float"\
+			"./install.sh --name rose-pine-korpsvart-float   --theme all --dest ${dest} --tweaks float   --size compact"\
+			"./install.sh --name rose-pine-korpsvart-outline --theme all --dest ${dest} --tweaks outline"\
+			"./install.sh --name rose-pine-korpsvart-outline --theme all --dest ${dest} --tweaks outline --size compact"\
+			"./install.sh --name rose-pine-korpsvart-macos   --theme all --dest ${dest} --tweaks macos"\
+			"./install.sh --name rose-pine-korpsvart-macos   --theme all --dest ${dest} --tweaks macos   --size compact"
 	else
 		./install.sh --name ${_pkgname} 	--theme all --dest ${dest}
 		./install.sh --name ${_pkgname} 	--theme all --dest ${dest} --size   compact

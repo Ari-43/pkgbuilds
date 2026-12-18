@@ -10,7 +10,6 @@ PKGBUILDs and related files are each in a subdirectory of this repository named 
 | ---------------------------------- | ----------------------------- |
 | kvantum-theme-rose-pine-git | Rosé Pine theme for Kvantum |
 | rose-pine-korpsvart-gtk-theme-git | [@Fausto-Korpsvart](https://github.com/Fausto-Korpsvart)'s take on the Rose Pine GTK theme |
-| vapor-openvr-git | An experimental implementation of an OpenVR runtime on top of OpenXR |
 | vrcx-vrcplus-git | Based on [vrcx-git](https://aur.archlinux.org/packages/vrcx-git) with spoofed VRChat+ |
 | guxplay-git | A system tray wrapper for UxPlay made with GTK3 |
 
@@ -31,4 +30,5 @@ In most cases I'm working on getting my changes into the original AUR package, p
 | [mxw-udev](https://aur.archlinux.org/packages/mxw-udev) | Rootless configuration and reporting for the mow and mxw Glorious Core v1 alternatives |
 | [neowofetch-git](https://aur.archlinux.org/packages/neowofetch-git) | Standalone installation of hyfetch's neofetch fork, neowofetch |
 | [equicord-hook](https://aur.archlinux.org/packages/equicord-hook) | Pacman hook to automatically (re)install Equicord when Discord or Equicord updates |
+| [vapor-openvr-git](https://aur.archlinux.org/packages/vapor-openvr-git) | An experimental implementation of an OpenVR runtime on top of OpenXR |
 

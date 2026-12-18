@@ -1,0 +1,11 @@
+--- a/src/services/appConfig.js
++++ b/src/services/appConfig.js
+@@ -17,7 +17,7 @@ const AppDebug =
+         debugFriendState: false,
+         debugRecompute: false,
+         debugIPC: false,
+-        debugVrcPlus: false,
++        debugVrcPlus: true,
+         errorNoty: null,
+         dontLogMeOut: false,
+         endpointDomain: 'https://api.vrchat.cloud/api/1',
